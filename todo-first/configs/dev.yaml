@@ -1,0 +1,11 @@
+env: "dev"
+
+server:
+  name: "todo"
+  port: ":9000"
+
+database:
+  url: "postgres://user:pass@localhost:5432/postgres?sslmode=disable"
+
+jwt:
+  secret: "uanenavijutebuanenaviju"
